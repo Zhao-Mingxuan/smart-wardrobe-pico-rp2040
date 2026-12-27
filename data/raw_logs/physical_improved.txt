@@ -1,0 +1,32 @@
+# MEM_FREE_BOOT_BYTES=186928
+Trial,Environment,Program,Condition,Event_us,Output_us,Latency_ms,Missed
+# === Improved 10-Trial Benchmark (Non-Blocking 10ms Scheduler + BoundedEventQueue) ===
+1,Physical,Improved,QUIET,55997771,56008322,10.551,0
+2,Physical,Improved,QUIET,58797776,58805489,7.713,0
+3,Physical,Improved,QUIET,61597766,61605450,7.684,0
+4,Physical,Improved,NORMAL,64397763,64405428,7.665,0
+5,Physical,Improved,NORMAL,67197764,67205431,7.667,0
+6,Physical,Improved,NORMAL,69997767,70000432,2.665,0
+7,Physical,Improved,BURST,72797766,72799428,1.662,0
+8,Physical,Improved,BURST,72947766,72952433,4.667,0
+9,Physical,Improved,BURST,73097773,73106454,8.681,0
+10,Physical,Improved,BURST,73247762,73249429,1.667,0
+# MEM_FREE_AFTER_BENCH_BYTES=181664
+# === Benchmark Complete; Live Dual-Core Monitoring Active ===
+# === Overflow Stress Test (12 Rapid Events into Capacity-8 Queue) ===
+# OVERFLOW_PUSH seq=1 status=ACCEPTED q_count=1/8 missed=0
+# OVERFLOW_PUSH seq=2 status=ACCEPTED q_count=2/8 missed=0
+# OVERFLOW_PUSH seq=3 status=ACCEPTED q_count=3/8 missed=0
+# OVERFLOW_PUSH seq=4 status=ACCEPTED q_count=4/8 missed=0
+# OVERFLOW_PUSH seq=5 status=ACCEPTED q_count=5/8 missed=0
+# OVERFLOW_PUSH seq=6 status=ACCEPTED q_count=6/8 missed=0
+# OVERFLOW_PUSH seq=7 status=ACCEPTED q_count=7/8 missed=0
+# OVERFLOW_PUSH seq=8 status=ACCEPTED q_count=8/8 missed=0
+# OVERFLOW_PUSH seq=9 status=OVERFLOW_DROPPED q_count=8/8 missed=1
+# OVERFLOW_PUSH seq=10 status=OVERFLOW_DROPPED q_count=8/8 missed=2
+# OVERFLOW_PUSH seq=11 status=OVERFLOW_DROPPED q_count=8/8 missed=3
+# OVERFLOW_PUSH seq=12 status=OVERFLOW_DROPPED q_count=8/8 missed=4
+# OVERFLOW_DRAINED=8 q_count=0 state=PRIORITY
+# OVERFLOW_RECOVERY state=RECOVERY buzzer_rem=0
+# OVERFLOW_FINAL state=NORMAL q_count=0 missed_total=4
+# === Overflow Stress Test Complete ===

@@ -1,0 +1,15 @@
+# MEM_FREE_BOOT_BYTES=211024
+Trial,Environment,Program,Condition,Event_us,Output_us,Latency_ms,Missed
+# === Baseline 10-Trial Benchmark (Blocking Polling Loop, Single-Slot Pending) ===
+1,Wokwi,Baseline,QUIET,825698,1174725,349.027,0
+2,Wokwi,Baseline,QUIET,3625695,3724172,98.477,0
+3,Wokwi,Baseline,QUIET,6425702,6800536,374.834,0
+4,Wokwi,Baseline,NORMAL,9225696,9350044,124.348,0
+5,Wokwi,Baseline,NORMAL,12025699,12426478,400.779,0
+6,Wokwi,Baseline,NORMAL,14825697,14975994,150.297,0
+7,Wokwi,Baseline,BURST,17625696,NA,NA,1
+8,Wokwi,Baseline,BURST,17775696,NA,NA,1
+9,Wokwi,Baseline,BURST,17925696,18052375,126.679,0
+10,Wokwi,Baseline,BURST,18075697,20601798,2526.101,0
+# MEM_FREE_AFTER_BENCH_BYTES=210240
+# === Baseline Benchmark Complete ===

@@ -1,0 +1,15 @@
+# Python & MicroPython
+__pycache__/
+*.py[cod]
+log/
+
+# Editor / tool local state
+.vscode/
+.micropico
+.DS_Store
+Thumbs.db
+
+# Exclude personal academic documents & slides
+*.pdf
+*.pptx
+*.docx
